@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/09/19 09:37:24.000.096,=C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/09/19 09:38:45.000.860,=C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/10/24 20:04:41.000.875,=C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/10/24 20:04:53.000.207,C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\UMain.pas</Transaction>
+    <Transaction>2025/10/24 20:04:53.000.207,C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\Unit1.fmx=C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\UMain.fmx</Transaction>
+    <Transaction>2025/10/24 20:05:56.000.837,C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\UMain.pas=C:\Users\Daniel\Music\InterstitialAdd\UMain.pas</Transaction>
+    <Transaction>2025/10/24 20:05:56.000.837,C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\UMain.fmx=C:\Users\Daniel\Music\InterstitialAdd\UMain.fmx</Transaction>
+    <Transaction>2025/10/24 20:06:09.000.170,C:\Users\Daniel\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\Daniel\Music\InterstitialAdd\Project1.dproj</Transaction>
+    <Transaction>2025/10/24 20:06:19.000.085,C:\Users\Daniel\Music\InterstitialAdd\Project1.dproj=C:\Users\Daniel\Music\InterstitialAdd\InterstitialAd.dproj</Transaction>
+    <Transaction>2025/10/24 20:06:57.000.595,=C:\Users\Daniel\Music\InterstitialAdd\Units\UInterstitialAd.pas</Transaction>
+    <Transaction>2025/10/24 20:06:57.000.646,=C:\Users\Daniel\Music\InterstitialAdd\Units\UInterstitialHelper.pas</Transaction>
+    <Transaction>2025/10/24 20:06:57.000.675,=C:\Users\Daniel\Music\InterstitialAdd\Units\UInterstitialHelperCallback.pas</Transaction>
+    <Transaction>2025/10/24 20:07:15.000.543,=C:\Users\Daniel\Music\InterstitialAdd\lib\aar\customad-release.aar</Transaction>
+  </Transactions>
+	<ActiveMobileDevice>
+		<NoProfile Android64="192.168.1.7:42399" Android="192.168.1.7:42399"/>
+	</ActiveMobileDevice>
+</BorlandProject>
